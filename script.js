@@ -7,8 +7,8 @@
 const CONFIG = {
   // Who it is for
   recipientName: "My Love",
-  senderName: "Yours, always",
-  pageTitle: "Happy New Year, {name}",
+  senderName: "Yours, Sakshu",
+  pageTitle: "Happy New Year, {Anisha}",
 
   // 1. Opening card
   introKicker: "For {name}",
@@ -59,8 +59,8 @@ const CONFIG = {
 
   // 3. Music
   musicKicker: "A song for you",
-  musicTitle: "Our Song",
-  musicArtist: "Artist Name",
+  musicTitle: "The one you Love♥️",
+  musicArtist: "",
   musicFile: "music.mp3",
   albumArt: "photo1.jpg",          // any photo file name
   pauseMusicOnFinalScreen: false,  // false = song keeps playing over the letter
@@ -81,7 +81,8 @@ I will be always be standing beside u otherwise behind u
 But on top of thst infront of u ...
 Hehehe 
 I love u 
-Anisha.... 💗💌"
+Anisha.... 💗💌
+"
   ],
   signOff: "With all my love,",
 
