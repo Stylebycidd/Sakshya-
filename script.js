@@ -70,9 +70,18 @@ const CONFIG = {
   finalHeading: "Happy New Year!",
   salutation: "{name},",
   finalMessage: [
-    "Thank you for making the last year softer, brighter and so much more mine than it would have been without you.",
-    "I don't know everything the new year will bring, but I know who I want beside me for it. May it be gentle with you and give you every reason to smile.",
-    "Here's to more ordinary days with you. They are my favourite kind."
+    "This year was tough nd tbh i didnt knew how to survive this year but, u were the only perosn who made me believe who iam nd what i can do♥️. You made me believe that giving up was never a choice sakshya...It was never an option..
+As the days went i became more confident, though god took u away from me🥀 nd i respect that also ik that if it would have been written..we would be together nd i will make sure to change my self till then..i will make sure to become the best version for my self nd anishuuu... I would make sure u would be proud of me...
+Happy new year my love..cutie patootiee🎀
+Baccha ...princesss🎀
+I hope this upcoming year will be filled with many happy things nd u would enjoy ur life trullly❤️‍🩹...
+I would always be there watching over 👀u, supporting u🫂....
+I will be always be standing beside u otherwise behind u
+
+But on top of thst infront of u ...
+Hehehe 
+I love u 
+Anisha.... 💗💌"
   ],
   signOff: "With all my love,",
 
